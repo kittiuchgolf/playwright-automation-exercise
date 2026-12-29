@@ -8,36 +8,6 @@
   ],
   "checks": [
     {
-      "t": "2026-11-11T03:22:24.882Z",
-      "results": {
-        "homepage": {
-          "ok": true,
-          "ms": 352,
-          "code": 200
-        },
-        "productsList": {
-          "ok": true,
-          "ms": 115,
-          "code": 200
-        },
-        "brandsList": {
-          "ok": true,
-          "ms": 290,
-          "code": 200
-        },
-        "searchProduct": {
-          "ok": true,
-          "ms": 323,
-          "code": 200
-        },
-        "verifyLogin": {
-          "ok": true,
-          "ms": 87,
-          "code": 404
-        }
-      }
-    },
-    {
       "t": "2026-11-11T13:01:46.486Z",
       "results": {
         "homepage": {
@@ -3603,6 +3573,36 @@
         "verifyLogin": {
           "ok": true,
           "ms": 118,
+          "code": 404
+        }
+      }
+    },
+    {
+      "t": "2026-12-29T14:04:18.515Z",
+      "results": {
+        "homepage": {
+          "ok": true,
+          "ms": 394,
+          "code": 200
+        },
+        "productsList": {
+          "ok": true,
+          "ms": 166,
+          "code": 200
+        },
+        "brandsList": {
+          "ok": true,
+          "ms": 116,
+          "code": 200
+        },
+        "searchProduct": {
+          "ok": true,
+          "ms": 239,
+          "code": 200
+        },
+        "verifyLogin": {
+          "ok": true,
+          "ms": 107,
           "code": 404
         }
       }
